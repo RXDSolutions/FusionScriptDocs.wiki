@@ -4,9 +4,9 @@ FusionMacro enables you write macros in your FusionInvest / Fusion Sophis client
 
 ## How it works
 
-A Toolkit is added to your client terminal which hooks into the core FusionInvest calculation engine. Whenever data is calculated by your client, FusionLink is notified and then streams the requested numbers out to listening Excel workbooks.
+A Toolkit is added to your client terminal which adds the scripting UI and also the execution engine. 
 
-This means that data from anywhere in your FusionInvest client can be requested and streamed out to Excel without having to have the data displayed within the client. FusionLink will ensure that all data subscribed to is calculated and kept up-to-date as defined by your preferences.
+You can use the inbuilt editor to write and execute scripts using Python.
 
 ## Example
 
