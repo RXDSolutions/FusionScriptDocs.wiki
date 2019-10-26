@@ -2,7 +2,7 @@
 
 Provides access to a Portfolio
 
-# Properties
+## Properties
 
 * Id
 * Name
@@ -10,14 +10,14 @@ Provides access to a Portfolio
 * IsLoaded
 * Positions - List of [[Position]]
 
-# Methods
+## Methods
 
 * Load()
 * Compute()
 * GetColumnValue(string columnName)
 
 
-# Example
+## Example
 
 ```python
 portfolio = Portfolio(12345)
