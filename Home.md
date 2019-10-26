@@ -18,7 +18,7 @@
 
 ---
 
-## Excel Functions
+## API Documenation
 
 ### Real-Time
 
