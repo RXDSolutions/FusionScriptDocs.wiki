@@ -12,6 +12,11 @@ Provides access to Application level information
 # Example
 
 ```python
-s = "Python syntax highlighting"
-print s
+portfolio = Portfolio(12345)
+if(portfolio.IsLoaded == False):
+   portfolio.Load()
+   portfolio.Compute()
+
+print(portfolio.FullName)
+
 ```
