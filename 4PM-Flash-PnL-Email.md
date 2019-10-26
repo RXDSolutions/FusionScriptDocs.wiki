@@ -1,9 +1,38 @@
+Creating a HTML table of PnLs
+
 ```python
+def getFashPL(id):
+    portfolio = Portfolio(id)
+    if portfolio.IsLoaded is False:
+        portfolio.Load()
 
+    portfolio.Compute()
+    daily = portfolio.GetColumnValue("Diff. Result curr. global (D-1)")
+    mtd = portfolio.GetColumnValue("Diff. Result curr. global (M-1)")
+    qtd = portfolio.GetColumnValue("Diff. Result curr. global (Q-1)")
+    ytd = portfolio.GetColumnValue("Diff. Result curr. global (Y-1)")
 
+    return daily, mtd, qtd, ytd
 
+def returnsTable(funds):
+        
+    resultHTML = '<table><thead><tr><th>Fund</th><th>Daily</th><th>MTD</th><th>QTD</th><th>YTD</th></tr></thead><tbody>' 
 
+    for fund in funds:
+        daily, mtd, qtd, ytd = getFashPL(fund)
 
+        resultHTML += '<tr>'
+        resultHTML += '<td>' + str(fund) + '</td>'
+        resultHTML += '<td>' + f'{daily:,.0f}' + '</td>'
+        resultHTML += '<td>' + f'{mtd:,.0f}' + '</td>'
+        resultHTML += '<td>' + f'{qtd:,.0f}' + '</td>'
+        resultHTML += '<td>' + f'{ytd:,.0f}' + '</td>'
+        resultHTML += '</tr>'
+
+    resultHTML += '</tbody></table>'
+    return resultHTML
+
+html = returnsTable(funds)
 ```
 
 Drawing a graph using Matplotlib
