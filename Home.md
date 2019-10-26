@@ -11,13 +11,6 @@
 * [[Compare]]
 * [[Adding a shortcut to a script to the Ribbon]]
 
-### Excel Client
-
-* [[Connecting Excel to a FusionMacro server]]
-* [[Multiple Excel workbooks]]
-* [[Loading and Calculating portfolios from Excel]]
-* [[Loading the FusionMacro Excel AddIn from FusionInvest / Fusion Sophis]]
-
 ## Security
 
 * [[Security Rights]]
