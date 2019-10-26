@@ -29,7 +29,7 @@ In order to make scripting easier for advanced users FusionMacro comes with API 
 * [[Position]]
 * [[Report]]
 * [[Portfolio Column]]
-* [[Transactions]]
+* [[Transaction]]
 
 ---
 
