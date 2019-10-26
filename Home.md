@@ -18,7 +18,7 @@
 
 ---
 
-## API Documenation
+## API Documentation
 
 ### Real-Time
 
