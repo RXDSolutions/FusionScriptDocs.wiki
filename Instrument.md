@@ -1,9 +1,12 @@
 # Description
 
-Provides access to Application level information
+Provides access to information about an Instrument
 
 # Properties
 
+* Id
+* Reference
+* Name
 
 # Methods
 
@@ -12,6 +15,6 @@ Provides access to Application level information
 # Example
 
 ```python
-s = "Python syntax highlighting"
-print s
+equity = Instrument(67001001)
+print(equity.Name)
 ```
