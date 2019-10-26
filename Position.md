@@ -1,6 +1,6 @@
 # Description
 
-Provides access to Application level information
+Provides access to a position
 
 # Properties
 
