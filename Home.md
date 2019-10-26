@@ -7,6 +7,7 @@
 * [[Managing FusionMacro]]
 * [[Configuring the ribbon for FusionMacro in 7.X and above]]
 * [[Writing a script]]
+* [[Triggers]]
 * [[Adding a shortcut to a script to the Ribbon]]
 
 ### Excel Client
