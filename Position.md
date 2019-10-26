@@ -2,19 +2,18 @@
 
 Provides access to a position
 
-# Properties
+## Properties
 
 * Id
 * Portfolio - [[Portfolio]]
 * Instrument - [[Instrument]]
 * Transactions -List of [[Transaction]]
 
-# Methods
+## Methods
 
 * GetColumnValue(columnName)
 
-
-# Example
+## Example
 
 ```python
 s = "Python syntax highlighting"
