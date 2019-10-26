@@ -1,4 +1,4 @@
-'''python
+```python
 import clr
 import FusionMacro as fm
 import random
@@ -28,4 +28,4 @@ p.Portfolio = fm.PortfolioCellValueHandler(PortfolioCellHandler)
 p.Position = fm.PositionCellValueHandler(PositionCellHandler)
 p.Underlying = fm.UnderlyingCellValueHandler(PositionCellHandler)
 p.Register()
-'''
+```
