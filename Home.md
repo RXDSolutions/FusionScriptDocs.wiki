@@ -37,3 +37,12 @@ In order to make scripting easier for advanced users FusionMacro comes with API 
 * [[Report]]
 * [[Portfolio Column]]
 * [[Transactions]]
+
+---
+
+## Examples
+
+* [[Custom Portfolio Column]]
+* [[4PM Flash PnL Email]]
+* [[Default Portfolio loading on startup]]
+* [[Creating a shortcut on the ribbon to a Report]]
