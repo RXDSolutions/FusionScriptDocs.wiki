@@ -2,17 +2,17 @@
 
 Provides access to information about an Instrument
 
-# Properties
+## Properties
 
 * Id
 * Reference
 * Name
 
-# Methods
+## Methods
 
 
 
-# Example
+## Example
 
 ```python
 equity = Instrument(67001001)
