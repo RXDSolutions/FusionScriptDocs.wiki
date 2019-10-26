@@ -1,17 +1,22 @@
 # Description
 
-Provides access to Application level information
+Provides access to Transaction level information
 
-# Properties
+## Properties
 
+* Id
+* TradeDate
+* TradeTime
+* Instrument - [[Instrument]]
+* Position - [[Position]]
 
-# Methods
+## Methods
 
+None
 
-
-# Example
+## Example
 
 ```python
-s = "Python syntax highlighting"
-print s
+t = Transaction(232323)
+print(str(t.TradeDate))
 ```
