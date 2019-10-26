@@ -2,14 +2,14 @@
 
 Provides access to Application level information
 
-# Properties
+## Properties
 
 
-# Methods
+## Methods
 
 
 
-# Example
+## Example
 
 ```python
 s = "Python syntax highlighting"
