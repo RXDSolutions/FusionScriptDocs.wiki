@@ -1,15 +1,23 @@
 # Description
 
-Provides access to Application level information
+Provides access to a report object
 
-# Properties
+## Constructors
 
+* Report(string name)
 
-# Methods
+## Properties
 
+* Name
+* OutputFileName
+* GenerationType
 
+## Methods
 
-# Example
+* AddParameter(name, value)
+* GenerateDocument()
+
+## Example
 
 ```python
 import FusionMacro as fm
