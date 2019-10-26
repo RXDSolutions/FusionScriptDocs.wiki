@@ -16,26 +16,26 @@
 * [[Loading and Calculating portfolios from Excel]]
 * [[Loading the FusionMacro Excel AddIn from FusionInvest / Fusion Sophis]]
 
+## Security
+
+* [[Security Rights]]
+
 ---
 
 ## API Documentation
 
-### Real-Time
+FusionMacro gives you full access to the FusionInvest / Fusion Sophis .net API and the documentation for this can be found along with your installation.
+
+In order to make scripting easier for advanced users FusionMacro comes with API wrappers around the Toolkit API. The wrappers and sample code are documented below.
 
 * [[Get Position Value]]
 * [[Get Portfolio Value]]
 * [[Get System Value]]
 * [[Get Portfolio Date]]
 * [[Get Portfolio Property]]
-
-### On-demand
-
 * [[Get Positions]]
 * [[Get Price History]]
 * [[Get Curve Points]]
-
-### Connection Management
-
 * [[Get Connection Status]]
 * [[Get Available Connections]]
 * [[Get Connection]]
