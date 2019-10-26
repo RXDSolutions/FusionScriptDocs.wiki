@@ -4,30 +4,28 @@ Provides a wrapper around the Portfolio Column allowing the easy creation of new
 
 As well as properties for the column details, the object takes three delegate callbacks
 
-# Constructors
+## Constructors
 
 * PortfolioColumn(string name)
 
-# Properties
+## Properties
 
 * string Name
 * string Group
-
 * bool RefreshOnUnknown
 * bool RefreshOnQuotation
 * bool RefreshOnInstrumentUpdate
 * bool RefreshOnPositionUpdate
 * bool RefreshOnPortfolioUpdate
-
 * PortfolioCellValueHandler Portfolio
 * PositionCellValueHandler Position
 * UnderlyingCellValueHandler Underlying
 
-# Methods
+## Methods
 
 * Register()
 
-# Example
+## Example
 
 ```python
 import clr
