@@ -6,7 +6,6 @@
 
 * [[Managing FusionMacro]]
 * [[Configuring the ribbon for FusionMacro in 7.X and above]]
-* [[Generating Excel functions from FusionInvest]]
 
 ### Excel Client
 
