@@ -12,6 +12,8 @@ Provides access to Application level information
 # Example
 
 ```python
-s = "Python syntax highlighting"
-print s
+import FusionMacro as fm
+report = fm.Report('Flash PnL Snapshot')
+report.AddParameter("FolioId", 29937)
+report.GenerateDocument()
 ```
