@@ -28,3 +28,19 @@ def createGraph(location):
 
 createGraph(graphLocation)
 ```
+
+Displaying a template email in Outlook for review
+
+```python
+def sendMail(body, attachments):
+    outlook = win32.Dispatch('outlook.application')
+    mail = outlook.CreateItem(0)
+    mail.To = 'mgmt@globalbank.com'
+    mail.Subject = 'Flash P&L'
+    mail.HTMLBody = body
+
+    for att in attachments:
+        mail.Attachments.Add(att)
+
+    mail.Display()
+```
