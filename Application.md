@@ -1,8 +1,6 @@
 # Description
 
-. 
-
-This is an real-time function so will update automatically.
+Provides access to Application level information
 
 # Properties
 
