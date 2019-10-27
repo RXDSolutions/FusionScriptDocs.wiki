@@ -1,5 +1,3 @@
-### Triggers
-
 The following triggers are supported by FusionMacro
 
 * **On defined schedule** - Runs the script according to the time selected. (Note: your client must be running at that time for the script to execute).
