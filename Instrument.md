@@ -4,13 +4,13 @@ Provides access to information about an Instrument
 
 ## Properties
 
-* Id
-* Reference
-* Name
+* Id - The sicovam of the instrument.
+* Reference - The reference of the instrument
+* Name - The name of the instrument.
 
 ## Methods
 
-
+* None
 
 ## Example
 
