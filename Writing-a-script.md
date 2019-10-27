@@ -19,9 +19,17 @@ Please see the examples listed here [[Home]] to get you started.
 
 #### Results
 
-Two result panes are available. Both show the output of the "print" statements in the Python code. If the print statements output HTML, the output is best viewed in that tab. 
+To view the output of [print](https://docs.python.org/3/library/functions.html#print) statements, two result panes are available. 
 
-If the script execution results in an exception, the exception details are displayed in the Results windows.
+##### Results
+
+The shows the output in plain text. Useful for debugging and for viewing errors that may have occurred.
+
+##### Results HTML
+
+The shows the output in HTML. To take advantage of this, the print statements should output valid HTML in order to build up a document. 
+
+This is useful for viewing the output of reports created in HTML.
 
 ### Details
 
