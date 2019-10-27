@@ -6,4 +6,6 @@ Users can add these buttons to their ribbon for easy access to run scripts to av
 2. Search for "ExecuteFusionMacro"
 3. Add the commands to the location desired in the Ribbon
 
+### Demo
+
 [ ![](images/SetupRibbonForScripts.gif) ](images/SetupRibbonForScripts.gif)
