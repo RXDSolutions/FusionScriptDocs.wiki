@@ -21,6 +21,7 @@ None
 ## Example
 
 ```python
-t = Transaction(232323)
+import FusionMacro as fm
+t = fm.Transaction(232323)
 print(str(t.TradeDate))
 ```
