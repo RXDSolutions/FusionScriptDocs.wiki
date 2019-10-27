@@ -8,4 +8,9 @@ The following triggers are supported by FusionMacro
 
 ## Adding a trigger to a script
 
+1. On the script edit screen, select the Triggers tab
+2. Click the Add button. A new row will be added to the trigger list.
+3. At the bottom, select the trigger type from the dropdown.
+4. If any additional parameters are required by the trigger they will appear below. 
+
 [ ![](images/EditMacro_Triggers.PNG) ](images/EditMacro_Triggers.PNG)
