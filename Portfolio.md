@@ -2,6 +2,10 @@
 
 Provides access to a Portfolio
 
+## Constructors
+
+* Portfolio(id)
+
 ## Properties
 
 * Id - Id of the portfolio
