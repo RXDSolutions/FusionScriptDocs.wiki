@@ -11,7 +11,7 @@
 * [[Compare]]
 * [[Adding a shortcut to a script to the Ribbon]]
 
-## Security
+### Security
 
 * [[Security Rights]]
 
