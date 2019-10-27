@@ -20,6 +20,7 @@ Provides access to a position
 ## Example
 
 ```python
-s = "Python syntax highlighting"
-print s
+import FusionMacro as fm
+position = fm.Position(123456)
+print(position.Id)
 ```
