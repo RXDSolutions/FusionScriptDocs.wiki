@@ -4,8 +4,8 @@
 
 ### FusionMacro
 
-* [[Managing FusionMacro]]
 * [[Configuring the ribbon for FusionMacro in 7.X and above]]
+* [[Managing FusionMacro]]
 * [[Writing a script]]
 * [[Triggers]]
 * [[Compare]]
