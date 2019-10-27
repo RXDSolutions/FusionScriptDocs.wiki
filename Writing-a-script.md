@@ -1,24 +1,60 @@
+The following describes the fields and tabs displayed on the manage macro screen.
 
-## Script
+### Title area
+
+The Id and Name are displayed and the name can be editing at the top of the window.
+
+### Script
+
+The script window 
 
 [ ![](images/EditMacro_Script.PNG) ](images/EditMacro_Script.PNG)
 
-## Details
+#### Code editor
+
+FusionMacro includes a built in Python editor which allows the user to write the macro will full syntax colourisation.
+
+Simply start writing your macro into this window and click "Execute" whenever you are ready.
+
+Please see the examples listed here [[Home]] to get you started.
+
+#### Results
+
+Two result panes are available. Both show the output of the "print" statements in the Python code. If the print statements output HTML, the output is best viewed in that tab. 
+
+If the script execution results in an exception, the exception details are displayed in the Results windows.
+
+### Details
 
 [ ![](images/EditMacro_Details.PNG) ](images/EditMacro_Details.PNG)
 
-## Triggers
+Shows additional information about the macro
+
+* Description: Allows the macro to be fully documented describing its purpose and what it is used for. 
+* Icon: Allows the user to select the icon that will be displayed in the Ribbon. See here [[Adding a shortcut to a script to the Ribbon]] for further information on how to configure these. 
+* Permission: Whether the script is for private use or for the firm.
+* Owner: In the case of a private script, the owner. See [[Security Rights]] for further information.
+
+### Triggers
 
 [ ![](images/EditMacro_Triggers.PNG) ](images/EditMacro_Triggers.PNG)
 
-## Audit
+Allows the user to setup and modify triggers associated with the macro. See [[Triggers]] for further information.
+
+### Audit
 
 [ ![](images/EditMacro_Audit.PNG) ](images/EditMacro_Audit.PNG)
 
-## Compare
+Shows all the changes that have been made to the setup of the macro including triggers.
+
+### Compare
 
 [ ![](images/EditMacro_Compare.PNG) ](images/EditMacro_Compare.PNG)
 
-## Execution History
+Allows the users to select different versions of the code to compare.
+
+### History
 
 [ ![](images/EditMacro_History.PNG) ](images/EditMacro_History.PNG)
+
+Each time the macro is triggered and executed the results are stored the database. The screen allows the user to load and view the results of each execution.
