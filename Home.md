@@ -21,7 +21,7 @@
 
 FusionMacro gives you full access to the FusionInvest / Fusion Sophis .net API and the documentation for this can be found along with your installation.
 
-In order to make scripting easier for advanced users FusionMacro comes with API wrappers around the Toolkit API. The wrappers and sample code are documented below.
+In order to make scripting easier for advanced users who are not experienced with the Toolkit, FusionMacro comes with API wrappers around the Toolkit API. The wrappers and sample code are documented below.
 
 * [[Application]]
 * [[Instrument]]
