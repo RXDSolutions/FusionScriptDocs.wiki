@@ -6,8 +6,6 @@ The Id and Name are displayed and the name can be editing at the top of the wind
 
 ### Script
 
-The script window 
-
 [ ![](images/EditMacro_Script.PNG) ](images/EditMacro_Script.PNG)
 
 #### Code editor
