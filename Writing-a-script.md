@@ -2,7 +2,8 @@ The following describes the fields and tabs displayed on the manage macro screen
 
 ### Title area
 
-The Id and Name are displayed and the name can be edited at the top of the window.
+* **Id** - The unique id of the macro
+* **Name** - The unique name for this macro. The name can be edited here.
 
 ### Script
 
@@ -28,10 +29,10 @@ If the script execution results in an exception, the exception details are displ
 
 Shows additional information about the macro
 
-* Description: Allows the macro to be fully documented describing its purpose and what it is used for. 
-* Icon: Allows the user to select the icon that will be displayed in the Ribbon. See here [[Adding a shortcut to a script to the Ribbon]] for further information on how to configure these. 
-* Permission: Whether the script is for private use or for the firm.
-* Owner: In the case of a private script, the owner. See [[Security Rights]] for further information.
+* **Description**: Allows the macro to be fully documented describing its purpose and what it is used for. 
+* **Icon**: Allows the user to select the icon that will be displayed in the Ribbon. See here [[Adding a shortcut to a script to the Ribbon]] for further information on how to configure these. 
+* **Permission**: Whether the script is for private use or for the firm.
+* **Owner**: In the case of a private script, the owner. See [[Security Rights]] for further information.
 
 ### Triggers
 
