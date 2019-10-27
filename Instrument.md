@@ -4,7 +4,7 @@ Provides access to information about an Instrument
 
 ## Constructors
 
-* Instrument(id sicovam)
+* Instrument(id)
 
 ## Properties
 
