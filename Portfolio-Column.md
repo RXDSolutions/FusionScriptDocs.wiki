@@ -1,5 +1,3 @@
-# Description
-
 Provides a wrapper around the Portfolio Column allowing the easy creation of new Portfolio Columns from Python.
 
 As well as properties for the column details, the object takes three delegate callbacks
