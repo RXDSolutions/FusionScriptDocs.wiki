@@ -1,5 +1,3 @@
-# Description
-
 Provides access to a Portfolio
 
 ## Constructors
