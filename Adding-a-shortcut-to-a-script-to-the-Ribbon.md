@@ -2,9 +2,7 @@ For each script the user has execute rights to, a Ribbon button is created with 
 
 Users can add these buttons to their ribbon for easy access to run scripts to avoid having to load the FusionMacros window and execute the script from there.
 
-1. Customize Ribbon.
-2. Search for "ExecuteFusionMacro"
-3. Add the commands to the location desired in the Ribbon
+The following demo walks through how to add a button to the ribbon.
 
 ### Demo
 
