@@ -2,6 +2,10 @@
 
 Provides access to information about an Instrument
 
+## Constructors
+
+* Instrument(id sicovam)
+
 ## Properties
 
 * Id - The sicovam of the instrument.
