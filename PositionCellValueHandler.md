@@ -1,0 +1,1 @@
+Delegate which is takes PositionId and returns a [[CellResult]]
