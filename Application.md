@@ -4,8 +4,8 @@ Provides access to Application level information
 
 ## Properties
 
-* SelectedPortfolios
-* SelectedPositions
+* SelectedPortfolios - Returns a List of integers where the number is the Portfolio Id.
+* SelectedPositions - Returns a List of integers where the number is the Position Id.
 
 ## Methods
 
