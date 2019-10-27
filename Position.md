@@ -2,6 +2,10 @@
 
 Provides access to a position
 
+## Constructors
+
+* Position(id)
+
 ## Properties
 
 * Id - The id of the position
