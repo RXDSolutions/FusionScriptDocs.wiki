@@ -1,5 +1,3 @@
-# Description
-
 Provides access to information about an Instrument
 
 ## Constructors
