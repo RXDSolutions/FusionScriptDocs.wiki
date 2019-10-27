@@ -18,6 +18,8 @@ Custom Portfolio columns
 Startup scripts setting up your environment each day.
 etc...
 
+---
+
 ## Using FusionMacro
 
 ### Setting up the UI
