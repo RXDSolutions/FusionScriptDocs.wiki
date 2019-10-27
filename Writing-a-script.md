@@ -49,7 +49,7 @@ Shows all the changes that have been made to the setup of the macro including tr
 
 [ ![](images/EditMacro_Compare.PNG) ](images/EditMacro_Compare.PNG)
 
-Allows the users to select different versions of the code to compare.
+Allows the users to select different versions of the code to compare. See [[Compare]] for more information.
 
 ### History
 
