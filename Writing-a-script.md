@@ -10,7 +10,7 @@ The Id and Name are displayed and the name can be edited at the top of the windo
 
 #### Code editor
 
-FusionMacro includes a built in Python editor which allows the user to write the macro will full syntax colourisation.
+FusionMacro includes a built in Python editor which allows the user to write the macro with full syntax highlighting.
 
 Simply start writing your macro into this window and click "Execute" whenever you are ready.
 
