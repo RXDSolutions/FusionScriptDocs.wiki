@@ -1,5 +1,3 @@
-# Description
-
 Provides access to Application level information
 
 ## Properties
