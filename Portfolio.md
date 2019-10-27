@@ -23,7 +23,8 @@ Provides access to a Portfolio
 ## Example
 
 ```python
-portfolio = Portfolio(12345)
+import FusionMacro as fm
+portfolio = fm.Portfolio(12345)
 if(portfolio.IsLoaded == False):
    portfolio.Load()
    portfolio.Compute()
