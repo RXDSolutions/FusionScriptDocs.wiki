@@ -1,7 +1,7 @@
 Creating a HTML table of PnLs
 
 ```python
-def getFashPL(id):
+def getFlashPL(id):
     portfolio = Portfolio(id)
     if portfolio.IsLoaded is False:
         portfolio.Load()
@@ -19,7 +19,7 @@ def returnsTable(funds):
     resultHTML = '<table><thead><tr><th>Fund</th><th>Daily</th><th>MTD</th><th>QTD</th><th>YTD</th></tr></thead><tbody>' 
 
     for fund in funds:
-        daily, mtd, qtd, ytd = getFashPL(fund)
+        daily, mtd, qtd, ytd = getFlashPL(fund)
 
         resultHTML += '<tr>'
         resultHTML += '<td>' + str(fund) + '</td>'
