@@ -19,6 +19,7 @@ Provides access to information about an Instrument
 ## Example
 
 ```python
-equity = Instrument(67001001)
+import FusionMacro as fm
+equity = fm.Instrument(67001001)
 print(equity.Name)
 ```
