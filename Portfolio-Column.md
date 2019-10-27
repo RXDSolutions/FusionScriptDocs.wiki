@@ -1,5 +1,3 @@
-# Description
-
 Provides a wrapper around the Portfolio Column allowing the easy creation of new Portfolio Columns from Python.
 
 As well as properties for the column details, the object takes three delegate callbacks
@@ -10,16 +8,16 @@ As well as properties for the column details, the object takes three delegate ca
 
 ## Properties
 
-* string Name
-* string Group
-* bool RefreshOnUnknown
-* bool RefreshOnQuotation
-* bool RefreshOnInstrumentUpdate
-* bool RefreshOnPositionUpdate
-* bool RefreshOnPortfolioUpdate
-* PortfolioCellValueHandler Portfolio
-* PositionCellValueHandler Position
-* UnderlyingCellValueHandler Underlying
+* Name - Gets or sets the name of the Portfolio Column.
+* Group - Gets or sets the group of the Portfolio Column.
+* RefreshOnUnknown - Gets or sets whether to refresh the value on an 'unknown' event type.
+* RefreshOnQuotation - Gets or sets whether to refresh the value on an 'quotation' event type.
+* RefreshOnInstrumentUpdate - Gets or sets whether to refresh the value on an 'instrument' event type.
+* RefreshOnPositionUpdate - Gets or sets whether to refresh the value on an 'position' event type.
+* RefreshOnPortfolioUpdate - Gets or sets whether to refresh the value on an 'portfolio' event type.
+* Portfolio - Sets the [[PortfolioCellValueHandler]] which defines the callback for when a value for the portfolio cell is requested.
+* Position - Sets the [[PositionCellValueHandler]] which defines the callback for when a value for the position cell is requested.
+* Underlying - Sets the [[UnderlyingCellValueHandler]] which defines the callback for when a value for the position cell is requested.
 
 ## Methods
 

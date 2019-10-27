@@ -1,0 +1,1 @@
+Delegate which is takes PortfolioId and returns a [[CellResult]]

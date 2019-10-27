@@ -1,0 +1,1 @@
+Delegate which is takes UnderlyingId and returns a [[CellResult]]

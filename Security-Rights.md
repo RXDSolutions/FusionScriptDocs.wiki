@@ -1,5 +1,3 @@
-# Security
-
 FusionMacro comes with a comprehensive security model which integrates to the FusionInvest / Fusion Sophis system.
 
 FusionMacro adds three SDK rights to FusionInvest / Fusion Sophis system which are named:

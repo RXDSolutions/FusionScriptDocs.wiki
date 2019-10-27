@@ -1,5 +1,3 @@
-# Description
-
 Provides access to a report object
 
 ## Constructors
