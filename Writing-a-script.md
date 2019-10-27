@@ -2,7 +2,7 @@ The following describes the fields and tabs displayed on the manage macro screen
 
 ### Title area
 
-The Id and Name are displayed and the name can be editing at the top of the window.
+The Id and Name are displayed and the name can be edited at the top of the window.
 
 ### Script
 
