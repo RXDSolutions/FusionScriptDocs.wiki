@@ -1,8 +1,8 @@
-## Getting Started with FusionMacro
+## Getting Started with FusionScript
 
 ### Overview
 
-FusionMacro enables you write macros or scripts that run inside your FusionInvest / Fusion Sophis client. The scripts have you full and easy access to the Sophis API using Python.
+FusionScript enables you write scripts that run inside your FusionInvest / Fusion Sophis client. The scripts have you full and easy access to the Sophis API using Python.
 
 ### How it works
 
@@ -22,11 +22,11 @@ You can use the inbuilt editor to write and execute scripts using Python.
 
 ---
 
-## Using FusionMacro
+## Using FusionScript
 
 ### Setting up the UI
 
-* [[Configuring the ribbon for FusionMacro in 7.X and above]]
+* [[Configuring the ribbon for FusionScript in 7.X and above]]
 * [[Adding a shortcut to a script to the Ribbon]]
 
 ### Writing scripts
@@ -44,9 +44,9 @@ You can use the inbuilt editor to write and execute scripts using Python.
 
 ## API Documentation
 
-FusionMacro gives you full access to the FusionInvest / Fusion Sophis .net API and the documentation for this can be found along with your installation.
+FusionScript gives you full access to the FusionInvest / Fusion Sophis .net API and the documentation for this can be found along with your installation.
 
-In order to make scripting easier for advanced users who are not experienced with the Toolkit, FusionMacro comes with API wrappers around the Toolkit API. The wrappers and sample code are documented below.
+In order to make scripting easier for advanced users who are not experienced with the Toolkit, FusionScript comes with API wrappers around the Toolkit API. The wrappers and sample code are documented below.
 
 * [[Application]]
 * [[Instrument]]
