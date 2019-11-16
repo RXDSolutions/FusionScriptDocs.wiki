@@ -26,12 +26,12 @@ You can use the inbuilt editor to write and execute scripts using Python.
 
 ### Setting up the UI
 
-* [[Configuring the ribbon for FusionScript in 7.X and above]]
+* [[Configuring the ribbon for FusionMacro in 7.X and above]]
 * [[Adding a shortcut to a script to the Ribbon]]
 
 ### Writing scripts
 
-* [[Managing FusionMacro]]
+* [[Managing FusionScript]]
 * [[Writing a script]]
 * [[Triggers]]
 * [[Compare]]
