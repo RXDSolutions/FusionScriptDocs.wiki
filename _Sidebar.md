@@ -1,5 +1,5 @@
 [RXD Solutions](http://www.rxdsolutions.co.uk/)
 
-[FusionMacro by RXD Solutions](http://www.rxdsolutions.co.uk/fusionmacro)
+[FusionScript by RXD Solutions](http://www.rxdsolutions.co.uk/fusionscript)
 
-[FAQ](http://www.rxdsolutions.co.uk/fusionmacro/faq)
+[FAQ](http://www.rxdsolutions.co.uk/fusionscript/faq)
